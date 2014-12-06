@@ -3,6 +3,7 @@ The SSD AngularJS website is a static HTML website that uses web services to rea
 The deployment is git-based.  These steps only apply to the deployment from 1.x to 2.x, in other words from the WP frontend to the NG frontend with WP backend.  In 2.x and beyond the deployment should consist of a single "git pull github master" where 'github' is a git repo.
 
 The deployment steps go like this:
+
 1. git clone [ssd-w3-ng-code] wwwroot-[todays_date]
 1. cp -R [wwwroot] wwwroot-[todays_date]/wp
 1. cd [wwwroot]-[todays_date]
@@ -24,4 +25,5 @@ The deployment steps go like this:
 - Wrong settings in RewriteBase will usually throw a 500 or 50x error.  Possible corrective action is to add/remove trailing slash, or try commenting it out by adding # as the first character in the line.
 
 To rollback:
+
 1.mv wwwroot-v1-BAK [wwwroot]
