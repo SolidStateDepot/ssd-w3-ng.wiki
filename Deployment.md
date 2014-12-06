@@ -19,7 +19,8 @@ The deployment steps go like this:
 1. cp -R wwwroot-[todays_date] wwwroot
 1. check site with web browser
 
-* Troubleshoot
+## Troubleshoot
+
 - If proxy scripts don't work check path and URLs in app/js/services.js.
 - Use developer toolbar to check proxy requests and responses.
 - Wrong settings in RewriteBase will usually throw a 500 or 50x error.  Possible corrective action is to add/remove trailing slash, or try commenting it out by adding # as the first character in the line.
