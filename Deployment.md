@@ -1,3 +1,7 @@
+The SSD AngularJS website is a static HTML website that uses web services to reach backend data.  It also consists of at least 3 PHP scripts to proxy AJAX calls to prevent CORS errors.  These PHP scripts do not and should not allow willy-nilly proxy requests in order to prevent malicious usage.
+
+The deployment is git-based.  These steps only apply to the deployment from 1.x to 2.x, in other words from the WP frontend to the NG frontend with WP backend.  In 2.x and beyond the deployment should consist of a single "git pull github master" where 'github' is a git repo.
+
 The deployment steps go like this:
 -  git clone [ssd-w3-ng-code] wwwroot-[todays_date]
 - cp -R [wwwroot] wwwroot-[todays_date]/wp
