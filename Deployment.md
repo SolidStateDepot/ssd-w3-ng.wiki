@@ -8,8 +8,8 @@ The deployment steps go like this:
 1. cp -R [wwwroot] wwwroot-[todays_date]/wp
 1. cd [wwwroot]-[todays_date]
 1. vi ./wp/.htaccess
-1.1. RewriteBase = /wp
-1.1. save, exit
+1. RewriteBase = /wp
+1. save, exit
 1. touch .htaccess
 1. vi .htaccess
 1.1. RewriteBase = /app
