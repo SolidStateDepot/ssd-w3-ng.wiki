@@ -14,10 +14,24 @@ The deployment steps go like this:
 1. vi .htaccess
 1.1. RewriteBase = /app
 1. check file permissions and ownership.  Probably need to sudo chown the files cloned with Git since shell user != httpd daemon user.  Ownership should be the same as wwwroot.  Use -R switch.  Read/write permissions should just be read.  There are 3+ proxy*.php files that probably need execute permission, not sure.  Permissions from wwwroot for wordpress should have copied over verbatim.
+1. cp proxy-flickr-template.php proxy-flickr.php
+1. cp proxy-meetup-template.php proxy-meetup.php
+1. edit proxy-flickr.php with your Flickr API key
+1. edit proxy-meetup.php with your Meetup API key
 1. cd ..
 1. mv [wwwroot] wwwroot-v1-BAK
 1. cp -R wwwroot-[todays_date] wwwroot
 1. check site with web browser
+
+## Proxies
+There are 3 proxy files for:
+- Wordpress API (no API key needed)
+- Meetup API (need API key)
+- Flickr API (need API key)
+
+Meetup and Flickr require API keys.  These API keys are not checked into this repository.  You must edit these files:
+- proxy-meetup-template.php
+- proxy-flickr-template.php
 
 ## Troubleshoot
 
