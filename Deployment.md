@@ -1,6 +1,18 @@
 The SSD AngularJS website is a static HTML website that uses web services to reach backend data.  It also consists of at least 3 PHP scripts to proxy AJAX calls to prevent CORS errors.  These PHP scripts do not and should not allow willy-nilly proxy requests in order to prevent malicious usage.
 
-The deployment is git-based.  These steps only apply to the deployment from 1.x to 2.x, in other words from the WP frontend to the NG frontend with WP backend.  In 2.x and beyond the deployment should consist of a single "git pull github master" where 'github' is a git repo.
+The deployment is git-based.  These steps only apply to the deployment from 1.x to 2.x, in other words from the WP site to the NG site with WP backend.  The steps for moving WP from the root to its own folder are at:
+http://codex.wordpress.org/Giving_WordPress_Its_Own_Directory
+
+In 2.x and beyond the deployment should consist of a single "git pull github master" where 'github' is a git repo.
+
+The deployment outline is:
+
+1. create a sandbox
+1. clone/download the new site from Github into the sandbox
+1. copy the WP site into a subfolder in the sandbox
+1. make changes to .htaccess and where required to have new site with WP served on a subfolder
+1. backup the current boulderhackerspace.com files
+1. do not worry about WP database backup
 
 The deployment steps go like this:
 
@@ -23,6 +35,10 @@ The deployment steps go like this:
 1. cp -R wwwroot-[todays_date] wwwroot
 1. check site with web browser
 
+## WordPress Changes
+- From the admin, two vars should be changed in wp-admin/options-general.php:
+
+
 ## Proxies
 There are 3 proxy files for:
 - Wordpress API (no API key needed)
@@ -33,12 +49,13 @@ Meetup and Flickr require API keys.  These API keys are not checked into this re
 - proxy-meetup-template.php
 - proxy-flickr-template.php
 
+## Rollback
+
+1. mv wwwroot-v1-BAK [wwwroot]
+
 ## Troubleshoot
 
 - If proxy scripts don't work check path and URLs in app/js/services.js.
 - Use developer toolbar to check proxy requests and responses.
 - Wrong settings in RewriteBase will usually throw a 500 or 50x error.  Possible corrective action is to add/remove trailing slash, or try commenting it out by adding # as the first character in the line.
 
-To rollback:
-
-1.mv wwwroot-v1-BAK [wwwroot]
