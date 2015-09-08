@@ -14,6 +14,7 @@ For development you will need:
 To get the site running locally for developmnent:
 - git clone git clone https://github.com/SolidStateDepot/ssd-w3-ng.git
 - *install Bower* (http://bower.io/#install-bower)
+- *install Grunt-CLI* (http://gruntjs.com/getting-started)
 - npm --verbose install
 - grunt --verbose build
 - configure Apache to serve [ssd-w3-ng]/dist
