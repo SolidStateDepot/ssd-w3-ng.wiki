@@ -6,8 +6,8 @@ The W3 NG site is purely a client-side angular HTML interface.  There are PHP se
 For development you will need:
 - computer running *nix OS
 - NodeJS + NPM installed
-- Bower installed
-- Grunt installed
+- Bower installed (http://bower.io/#install-bower)
+- Grunt-CLI (Grunt) installed (http://gruntjs.com/getting-started)
 - Apache installed
 
 ## Getting Started
