@@ -18,3 +18,4 @@ To get the site running locally for developmnent:
 - npm --verbose install
 - grunt --verbose build
 - configure Apache to serve [ssd-w3-ng]/dist
+- *load site in standards-compliant browser*
